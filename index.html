@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Only Used Tesla – Cash Offer Intake</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="out-shell">
+    <section class="out-card">
+      <form class="wizard" action="success.html" method="get" novalidate>
+        <!--
+          Project name: OUT Cash Offer Intake v1
+          Simple, thumb-friendly, CSS-only multi-step wizard.
+        -->
+
+        <!-- Step toggles (CSS-only navigation) -->
+        <input type="radio" name="wizard-step" id="step-1" class="wizard-step-toggle" checked />
+        <input type="radio" name="wizard-step" id="step-2" class="wizard-step-toggle" />
+        <input type="radio" name="wizard-step" id="step-3" class="wizard-step-toggle" />
+        <input type="radio" name="wizard-step" id="step-4" class="wizard-step-toggle" />
+
+        <header class="wizard-header">
+          <div class="wizard-header-main">
+            <div class="wizard-title-block">
+              <p class="wizard-eyebrow">ONLY USED TESLA</p>
+              <h1 class="wizard-title">Cash offer request</h1>
+              <p class="wizard-subtitle">
+                Answer a few quick questions about your Tesla to receive a firm cash offer.
+              </p>
+            </div>
+            <label for="step-1" class="wizard-reset">Start over</label>
+          </div>
+
+          <div class="wizard-progress">
+            <div class="wizard-progress-track">
+              <div class="wizard-progress-fill"></div>
+            </div>
+            <ol class="wizard-progress-labels">
+              <li>Vehicle</li>
+              <li>Condition</li>
+              <li>Contact</li>
+              <li>Review</li>
+            </ol>
+          </div>
+        </header>
+
+        <div class="wizard-steps">
+          <!-- STEP 1: Vehicle details -->
+          <section class="wizard-step wizard-step-1">
+            <h2 class="wizard-step-title">Step 1 of 4 · Vehicle details</h2>
+            <p class="wizard-step-subtitle">
+              Start with your VIN and a few basics so we can identify your Tesla.
+            </p>
+
+            <div class="field">
+              <label for="vin">VIN (17 characters)</label>
+              <input
+                id="vin"
+                name="vin"
+                type="text"
+                inputmode="text"
+                autocomplete="off"
+                minlength="17"
+                maxlength="17"
+                placeholder="7G2CEHEDXRA014036"
+                required
+              />
+              <p class="field-help">
+                You can find this on your registration, insurance card, or at the base of the windshield.
+              </p>
+            </div>
+
+            <div class="field-group">
+              <div class="field">
+                <label for="year">Year</label>
+                <select id="year" name="year">
+                  <option value="">Select year</option>
+                  <option>2025</option>
+                  <option>2024</option>
+                  <option>2023</option>
+                  <option>2022</option>
+                  <option>2021</option>
+                  <option>2020</option>
+                  <option>2019</option>
+                  <option>2018</option>
+                  <option>2017</option>
+                  <option>2016</option>
+                  <option>2015</option>
+                  <option>2014</option>
+                  <option>2013</option>
+                  <option>2012</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="model">Model</label>
+                <select id="model" name="model">
+                  <option value="">Select model</option>
+                  <option>Model S</option>
+                  <option>Model 3</option>
+                  <option>Model X</option>
+                  <option>Model Y</option>
+                  <option>Cybertruck</option>
+                  <option>Roadster</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <div class="field">
+                <label for="trim">Trim / drivetrain</label>
+                <select id="trim" name="trim">
+                  <option value="">Select trim</option>
+                  <option>Base / Standard Range</option>
+                  <option>Long Range</option>
+                  <option>Performance</option>
+                  <option>Plaid</option>
+                  <option>Founders / Signature</option>
+                  <option>Other / Unsure</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="color">Exterior color</label>
+                <select id="color" name="exterior_color">
+                  <option value="">Select color</option>
+                  <option>Black</option>
+                  <option>White</option>
+                  <option>Silver / Gray</option>
+                  <option>Blue</option>
+                  <option>Red</option>
+                  <option>Other / Wrap</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="odometer">Odometer (miles)</label>
+              <input
+                id="odometer"
+                name="odometer"
+                type="number"
+                inputmode="numeric"
+                min="0"
+                step="100"
+                placeholder="10,000"
+              />
+            </div>
+
+            <fieldset class="field field-segmented">
+              <legend>Financing type</legend>
+              <div class="segmented-group">
+                <input
+                  type="radio"
+                  id="fin-lease"
+                  name="financing"
+                  class="segmented-input"
+                  value="lease"
+                />
+                <label for="fin-lease" class="segmented-label">Lease</label>
+
+                <input
+                  type="radio"
+                  id="fin-finance"
+                  name="financing"
+                  class="segmented-input"
+                  value="finance"
+                />
+                <label for="fin-finance" class="segmented-label">Finance</label>
+
+                <input
+                  type="radio"
+                  id="fin-paid"
+                  name="financing"
+                  class="segmented-input"
+                  value="paid-off"
+                />
+                <label for="fin-paid" class="segmented-label">Paid off</label>
+              </div>
+            </fieldset>
+
+            <nav class="wizard-nav">
+              <span class="wizard-nav-placeholder"></span>
+              <label for="step-2" class="btn btn-primary">Next</label>
+            </nav>
+          </section>
+
+          <!-- STEP 2: Vehicle condition -->
+          <section class="wizard-step wizard-step-2">
+            <h2 class="wizard-step-title">Step 2 of 4 · Vehicle condition</h2>
+            <p class="wizard-step-subtitle">
+              A few quick questions so we can price your Tesla accurately.
+            </p>
+
+            <div class="field">
+              <label for="accident-history">Accident history</label>
+              <select id="accident-history" name="accident_history">
+                <option value="">Please select</option>
+                <option>No accidents</option>
+                <option>Previous accident(s) with minor damage</option>
+                <option>Previous accident(s) with frame damage</option>
+                <option>Previous accident(s) where airbag was deployed</option>
+                <option>Rental-branded title</option>
+                <option>Flood-branded title</option>
+                <option>Lemon-branded title</option>
+                <option>An odometer issue</option>
+                <option>Salvaged title</option>
+                <option>Rebuilt title</option>
+                <option>Other / Unsure</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <div class="field">
+                <label for="vehicle-condition">Overall condition</label>
+                <select id="vehicle-condition" name="vehicle_condition">
+                  <option value="">Please select</option>
+                  <option>Like new</option>
+                  <option>Average</option>
+                  <option>Not great</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="num-accidents">Number of accidents</label>
+                <select id="num-accidents" name="num_accidents">
+                  <option value="">Please select</option>
+                  <option>0</option>
+                  <option>1</option>
+                  <option>2</option>
+                  <option>3+</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="num-keys">Number of keys</label>
+              <select id="num-keys" name="num_keys">
+                <option value="">Please select</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3+</option>
+                <option>Key cards only</option>
+              </select>
+            </div>
+
+            <fieldset class="field field-toggle">
+              <legend>Is there any damage on the vehicle?</legend>
+              <div class="toggle-group">
+                <input
+                  type="radio"
+                  id="damage-yes"
+                  name="damage"
+                  class="toggle-input"
+                  value="yes"
+                />
+                <label for="damage-yes" class="toggle-label">Yes</label>
+
+                <input
+                  type="radio"
+                  id="damage-no"
+                  name="damage"
+                  class="toggle-input"
+                  value="no"
+                />
+                <label for="damage-no" class="toggle-label">No</label>
+              </div>
+            </fieldset>
+
+            <fieldset class="field field-toggle">
+              <legend>Are there any aftermarket parts on the vehicle?</legend>
+              <div class="toggle-group">
+                <input
+                  type="radio"
+                  id="aftermarket-yes"
+                  name="aftermarket"
+                  class="toggle-input"
+                  value="yes"
+                />
+                <label for="aftermarket-yes" class="toggle-label">Yes</label>
+
+                <input
+                  type="radio"
+                  id="aftermarket-no"
+                  name="aftermarket"
+                  class="toggle-input"
+                  value="no"
+                />
+                <label for="aftermarket-no" class="toggle-label">No</label>
+              </div>
+            </fieldset>
+
+            <fieldset class="field field-toggle">
+              <legend>Has the vehicle ever been smoked in?</legend>
+              <div class="toggle-group">
+                <input
+                  type="radio"
+                  id="smoked-yes"
+                  name="smoked"
+                  class="toggle-input"
+                  value="yes"
+                />
+                <label for="smoked-yes" class="toggle-label">Yes</label>
+
+                <input
+                  type="radio"
+                  id="smoked-no"
+                  name="smoked"
+                  class="toggle-input"
+                  value="no"
+                />
+                <label for="smoked-no" class="toggle-label">No</label>
+              </div>
+            </fieldset>
+
+            <nav class="wizard-nav">
+              <label for="step-1" class="btn btn-secondary">Back</label>
+              <label for="step-3" class="btn btn-primary">Next</label>
+            </nav>
+          </section>
+
+          <!-- STEP 3: Contact information -->
+          <section class="wizard-step wizard-step-3">
+            <h2 class="wizard-step-title">Step 3 of 4 · Contact info</h2>
+            <p class="wizard-step-subtitle">
+              We'll send your firm cash offer to these details.
+            </p>
+
+            <div class="field-group">
+              <div class="field">
+                <label for="first-name">First name</label>
+                <input
+                  id="first-name"
+                  name="first_name"
+                  type="text"
+                  autocomplete="given-name"
+                  placeholder="Adam"
+                />
+              </div>
+
+              <div class="field">
+                <label for="last-name">Last name</label>
+                <input
+                  id="last-name"
+                  name="last_name"
+                  type="text"
+                  autocomplete="family-name"
+                  placeholder="Qureshi"
+                />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="email">Email address</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                placeholder="you@example.com"
+              />
+            </div>
+
+            <div class="field">
+              <label for="phone">Mobile phone</label>
+              <input
+                id="phone"
+                name="phone"
+                type="tel"
+                inputmode="tel"
+                autocomplete="tel"
+                placeholder="(555) 123-4567"
+              />
+              <p class="field-help">
+                We'll text you when your offer is ready. No spam, ever.
+              </p>
+            </div>
+
+            <div class="field">
+              <label for="zip">Where is the vehicle located? (ZIP code)</label>
+              <input
+                id="zip"
+                name="zip"
+                type="text"
+                inputmode="numeric"
+                autocomplete="postal-code"
+                maxlength="10"
+                placeholder="11772"
+              />
+            </div>
+
+            <fieldset class="field field-toggle">
+              <legend>Preferred way to reach you</legend>
+              <div class="toggle-group toggle-group-wrap">
+                <input
+                  type="checkbox"
+                  id="contact-text"
+                  name="contact_pref_text"
+                  class="toggle-input"
+                />
+                <label for="contact-text" class="toggle-label toggle-label-pill">Text</label>
+
+                <input
+                  type="checkbox"
+                  id="contact-email"
+                  name="contact_pref_email"
+                  class="toggle-input"
+                />
+                <label for="contact-email" class="toggle-label toggle-label-pill">Email</label>
+
+                <input
+                  type="checkbox"
+                  id="contact-call"
+                  name="contact_pref_call"
+                  class="toggle-input"
+                />
+                <label for="contact-call" class="toggle-label toggle-label-pill">Call</label>
+              </div>
+            </fieldset>
+
+            <p class="small-print">
+              By tapping “Next”, you agree that Only Used Tesla may contact you about this cash
+              offer request using the details you provide. This is not a commitment to sell.
+            </p>
+
+            <nav class="wizard-nav">
+              <label for="step-2" class="btn btn-secondary">Back</label>
+              <label for="step-4" class="btn btn-primary">Next</label>
+            </nav>
+          </section>
+
+          <!-- STEP 4: Review & submit -->
+          <section class="wizard-step wizard-step-4">
+            <h2 class="wizard-step-title">Step 4 of 4 · Review & submit</h2>
+            <p class="wizard-step-subtitle">
+              Last step. Tell us anything else we should know and send your Tesla for review.
+            </p>
+
+            <div class="field">
+              <label for="extra-notes">Anything else we should know?</label>
+              <textarea
+                id="extra-notes"
+                name="extra_notes"
+                rows="4"
+                placeholder="Example: small curb rash on rear wheel, recent service, added OEM tow hitch…"
+              ></textarea>
+            </div>
+
+            <div class="field">
+              <label for="best-time">Best time to reach you (optional)</label>
+              <input
+                id="best-time"
+                name="best_time"
+                type="text"
+                placeholder="Weekdays after 5pm, weekends, etc."
+              />
+            </div>
+
+            <label class="field checkbox-field">
+              <input type="checkbox" name="info_confirmed" />
+              <span>I confirm the information I’ve provided is accurate to the best of my knowledge.</span>
+            </label>
+
+            <p class="small-print">
+              Once you submit, a specialist will review your Tesla and send a firm cash offer—often
+              in under 30 minutes during business hours.
+            </p>
+
+            <nav class="wizard-nav">
+              <label for="step-3" class="btn btn-secondary">Back</label>
+              <button type="submit" class="btn btn-primary">Submit for cash offer</button>
+            </nav>
+          </section>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
